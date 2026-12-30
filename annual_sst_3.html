@@ -120,14 +120,14 @@
 <body>
     <div class="container">
         <div class="animation">
-            <img id="_anim_imgbc839fb844a546b7ac07259320d612df">
+            <img crossorigin="anonymous" id="_anim_imgbc839fb844a546b7ac07259320d612df">
         </div>
         <div class="animation">
             <div class="title-container">
                 <div class="title-line"><span class="year-1960-2023">1960-2023</span>年全球年平均海表溫差異(°C)</div>
                 <div class="title-line">基準值<span class="year-1995-2014">1995-2014</span>年平均海表溫</div>
             </div>
-            <img id="_static_imgbc839fb844a546b7ac07259320d612df">
+            <img crossorigin="anonymous" id="_static_imgbc839fb844a546b7ac07259320d612df">
         </div>
     </div>
     <div class="anim-controls">
@@ -175,11 +175,13 @@
 
             for (var i = 0; i < frames.length; i++) {
                 this.frames[i] = new Image();
+                this.frames[i].crossOrigin = "anonymous";
                 this.frames[i].src = frames[i];
             }
 
             for (var i = 0; i < frames1.length; i++) {
                 this.frames1[i] = new Image();
+                this.frames1[i].crossOrigin = "anonymous";
                 this.frames1[i].src = frames1[i];
             }
 

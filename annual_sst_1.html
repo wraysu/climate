@@ -22,6 +22,7 @@ href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.cs
     for (var i=0; i<frames.length; i++)
     {
      this.frames[i] = new Image();
+     this.frames[i].crossOrigin = "anonymous";
      this.frames[i].src = frames[i];
     }
     var slider = document.getElementById(this.slider_id);
@@ -242,7 +243,7 @@ input[type=range].anim-slider {
 
 <div class="container">
   <div class="animation">
-    <img id="_anim_imgbc839fb844a546b7ac07259320d612df">
+    <img crossorigin="anonymous" id="_anim_imgbc839fb844a546b7ac07259320d612df">
     <div class="anim-controls">
       <input id="_anim_sliderbc839fb844a546b7ac07259320d612df" type="range" class="anim-slider"
              name="points" min="0" max="1" step="1" value="0"
@@ -282,7 +283,7 @@ input[type=range].anim-slider {
     </div>
   </div>
   <div class="static-image">
-    <img src="https://dwfile1.ncdr.nat.gov.tw/disp/ncdr_wave/sst/p1.png" alt="Static Image">
+    <img crossorigin="anonymous" src="https://dwfile1.ncdr.nat.gov.tw/disp/ncdr_wave/sst/p1.png" alt="Static Image">
   </div>
 </div>
 
